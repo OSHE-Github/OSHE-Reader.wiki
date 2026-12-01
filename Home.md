@@ -14,6 +14,6 @@ TODO
 TODO
 
 # Reports
-### Fall 2025
-### Spring 2026
+### [Fall 2025](Reports/OSHE Reader Fall 2025 Semester Report.pdf)
+### [Spring 2026](Reports/OSHE Reader Spring 2026 Semester Report.pdf)
 ### Fall 2026
