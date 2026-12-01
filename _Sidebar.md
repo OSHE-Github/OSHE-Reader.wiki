@@ -1,15 +1,14 @@
 ### [Home](https://github.com/OSHE-Github/OSHE-Reader/wiki)
 ## Ordering
-### Tutorial - JLCPCB
+### [Tutorial - JLCPCB](https://github.com/OSHE-Github/OSHE-Reader/wiki/Tutorial-%E2%80%90-JLCPCB)
 ## Materials
-### BOM
+### [BOM](https://github.com/OSHE-Github/OSHE-Reader/wiki/BOM)
 ## Building
-### Soldering Strategies
-### Harder Components
-### Notes
+### [Soldering Strategies](https://github.com/OSHE-Github/OSHE-Reader/wiki/Soldering-Strategies)
+### [Harder Components](https://github.com/OSHE-Github/OSHE-Reader/wiki/Harder-Components)
+### [Walkthrough](https://github.com/OSHE-Github/OSHE-Reader/wiki/Walkthrough
 ## Flashing
-### CrossPoint Reader
-### About the MCU
+### [Link to CrossPoint Reader](https://crosspointreader.com/)
+### [Tutorial - Flashing Firmware](https://github.com/OSHE-Github/OSHE-Reader/wiki/Tutorial-%E2%80%90-Flashing-Firmware)
 ## Case
-### Files
-### Settings
+### [Printing the Case](https://github.com/OSHE-Github/OSHE-Reader/wiki/Printing-the-Case)
