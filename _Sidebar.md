@@ -1,7 +1,7 @@
 ### [Home](https://github.com/OSHE-Github/OSHE-Reader/wiki)
-# Ordering
+## Ordering
 ### Tutorial
-# Materials
-# Building
-# Flashing
-# Case
+## Materials
+## Building
+## Flashing
+## Case
