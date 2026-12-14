@@ -97,11 +97,5 @@
 - [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader)
     - Original open-source firmware used as the foundation for the OSHE Reader.
 
-- [OSHE Reader Repository](https://github.com/OSHE-Github/OSHE-Reader)
-    - Our custom hardware design, firmware modifications, and project documentation.
-
-- [OSHE Firmware Changes](https://github.com/OSHE-Github/OSHE-Reader/commit/2b4d27afc1bd7f9ba06d1551596efda9cf5946ab)
-    - Documentation of the firmware modifications made to support the OSHE Reader.
-
-- Referenced the [Silkscreen project](https://github.com/iandchasse/silkscreen-pcb) 
+- [Silkscreen project](https://github.com/iandchasse/silkscreen-pcb) 
     - for inspiration when designing our hardware and adapting the CrossPoint firmware to our custom PCB.
