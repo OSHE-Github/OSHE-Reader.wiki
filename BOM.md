@@ -1,5 +1,6 @@
-BQ25616RTWR | 1 | https://www.mouser.com/en/ProductDetail/Texas-Instruments/BQ25616RTWR?qs=GBLSl2AkirsDraYGbx2aRw%3D%3D | https://www.digikey.com/en/products/detail/texas-instruments/BQ25616RTWR/11615973 | $3.19
+Part Name | Quantity | Mouser Link | DigiKey Link | Avg Price
 -- | -- | -- | -- | --
+BQ25616RTWR | 1 | https://www.mouser.com/en/ProductDetail/Texas-Instruments/BQ25616RTWR?qs=GBLSl2AkirsDraYGbx2aRw%3D%3D | https://www.digikey.com/en/products/detail/texas-instruments/BQ25616RTWR/11615973 | $3.19
 Adafruit 3983 (10-pack) | 1 | https://www.mouser.com/c/?q=Adafruit%203983 | https://www.digikey.com/en/products/detail/adafruit-industries-llc/3983/9826291 | $1.95
 1uF 1206 Capacitor | 5 | https://www.mouser.com/en/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/multilayer-ceramic-capacitors-mlcc-smd-smt/?capacitance=1%20uF&case%20code%20-%20in=1206 | https://www.digikey.com/en/products/filter/ceramic-capacitors/60?s=N4IgTCBcDaICwAYDsBmADABiQdgDQFUAjOABwE8cB7EAXQF8g | $0.10
 4.7uF 1206 Capacitor | 9 | https://www.mouser.com/en/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/multilayer-ceramic-capacitors-mlcc-smd-smt/?capacitance=4.7%20uF&case%20code%20-%20in=1206 | https://www.digikey.com/en/products/filter/ceramic-capacitors/60?s=N4IgTCBcDaICwAYDsBmADABiQdgDQFUAjOABwE8cB7EAXQF8g | $0.12
@@ -10,7 +11,7 @@ Adafruit 3983 (10-pack) | 1 | https://www.mouser.com/c/?q=Adafruit%203983 | http
 MBR0530 | 3 | https://www.mouser.com/ProductDetail/onsemi/MBR0530?qs=VOMQJJE%252BBNniwJKcE3T43Q%3D%3D | https://www.digikey.com/en/products/detail/smc-diode-solutions/MBR0530/16692306 | $0.25
 SMF5.0A | 1 | https://www.mouser.com/c/?q=SMF5.0A | https://www.digikey.com/en/products/detail/smc-diode-solutions/SMF5-0A/21705383 | $0.30
 LED 1206 | 2 | https://www.mouser.com/c/optoelectronics/led-lighting/leds-light-emitting-diodes/?mounting%20style=SMD%2FSMT&package%20%2F%20case=1206%20%283216%20metric%29 | https://www.digikey.com/en/products/filter/led-indication-discrete/105 | $0.20
-112L-TDA0 | 1 | https://www.mouser.com/c/?q=112L-TDA0 | https://www.digikey.com/en/products/detail/attend-technology/112L-TDA0/26236322 | $3.51
+112L-TDA0/GTF4P17131HR | 1 | https://www.mouser.com/en/ProductDetail/Amphenol-Commercial-Products/GTF4P17131HR?qs=rrS6PyfT74cF6c1B1DCt1A%3D%3D | https://www.digikey.com/en/products/detail/attend-technology/112L-TDA0/26236322 | $3.51
 47uH Inductor (5.0x5.0x4.0mm) | 1 | https://www.mouser.com/en/c/passive-components/inductors-chokes-coils/?inductance=47%20uH | https://www.digikey.com/en/products/filter/fixed-inductors/71 | $0.65
 1uH Inductor (1206) | 1 | https://www.mouser.com/c/passive-components/inductors-chokes-coils/?case%20code%20-%20in=1206&inductance=1%20uH | https://www.digikey.com/en/products/filter/fixed-inductors/71 | $0.25
 10uH Inductor (1206) | 1 | https://www.mouser.com/c/passive-components/inductors-chokes-coils/?case%20code%20-%20in=1206&inductance=10%20uH | https://www.digikey.com/en/products/filter/fixed-inductors/71 | $0.30
@@ -32,6 +33,10 @@ Adafruit 6050 | 1 | https://www.mouser.com/c/?q=Adafruit%206050 | https://www.di
 74LVC1G04 | 1 | https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/74LVC1G04W5-7?qs=8Dv1RiiPiVJr3C1LRLmsKw%3D%3D | https://www.digikey.com/en/products/detail/nexperia-usa-inc/74LVC1G04GW-125/763183 | $0.13
 TPS923610DRLR | 1 | https://www.mouser.com/ProductDetail/Texas-Instruments/TPS923610DRLR?qs=6avfeC6zeS4q7%2F134KCjZw%3D%3D | https://www.digikey.com/en/products/detail/texas-instruments/TPS923610DRLR/28245042 | $0.92
 TLV75533PDBV | 1 | https://www.mouser.com/en/ProductDetail/Texas-Instruments/TLV75533PDBVR?qs=55YtniHzbhAKEwqeO2xJXQ%3D%3D | https://www.digikey.com/en/products/detail/texas-instruments/TLV75533PDBVR/9356541 | $0.42
-ESP32-S3-WROOM-1 | 1 | https://www.mouser.com/c/?q=ESP32-S3-WROOM-1 | https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N8/15200089 | $5.66
-GDEY0426T82-FL01C | 1 | Not stocked on Mouser (see Good Display) | Not stocked on DigiKey (see Good Display) | $22.00
+ESP32-S3-WROOM-1 N16R8* | 1 | https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1-N16R8?qs=Li%252BoUPsLEnvQc9gW6AMhZg%3D%3D | https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642?s=N4IgTCBcDaIKYGcAOBmMBaBKAEA7AjAGwBOAHCALoC%2BQA | $6.80
+GDEY0426T82-FL01C | 1 | Not stocked on Mouser (see Good Display) | Not stocked on DigiKey (see Good Display) | $24.38
 LiPo Battery (1Ah) | 1 | Not stocked on Mouser (see Adafruit/Amazon) | Not stocked on DigiKey (see Adafruit/Amazon) | $9.95
+
+### Total Cost: ~$70 (may vary on parts, excluding shipping)
+
+*ESP32-S3 module must have 16MB of flash and 8MB of PSRAM!
