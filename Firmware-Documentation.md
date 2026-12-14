@@ -98,4 +98,4 @@
     - Original open-source firmware used as the foundation for the OSHE Reader.
 
 - [Silkscreen project](https://github.com/iandchasse/silkscreen-pcb) 
-    - for inspiration when designing our hardware and adapting the CrossPoint firmware to our custom PCB.
+    - for inspiration when designing and adapting the CrossPoint firmware to our custom PCB.
