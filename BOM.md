@@ -1,40 +1,37 @@
-Part/Designation | Designator | Quantity
--- | -- | --
-BQ25616RTWR | battery_manager1 | 1
-Adafruit 3983 (10-pack) | bottom_left_button1, bottom_right_button1, home_button1, top_left_button1, top_right_button1 | 1
-1uF 1206 Capacitor | C1, C2, C3, C11, C22 | 5
-4.7uF 1206 Capacitor | C4, C5, C6, C7, C8, C9, C10, C14, C17 | 9
-10uF 1206 Capacitor | C12, C13, C15, C19, C26 | 5
-0.1uF 1206 Capacitor | C16, C25 | 2
-4.7uF/50V 1206 Capacitor | C18 | 1
-47nF 1206 Capacitor | C20 | 1
-MBR0530 | D1, D2, D3 | 3
-SMF5.0A | D6 | 1
-LED 1206 | D7, D8 | 2
-Display Connector | display_connector1 | 1
-Front Light Connector | front_light_connector1 | 1
-112L-TDA0 | J2 | 1
-47uH Inductor (5.0x5.0x4.0mm) | L1 | 1
-1uH Inductor | L2 | 1
-10uH Inductor | L3 | 1
-Si1308EDL | Q1 | 1
-BSS138 | Q2, Q3 | 2
-0.47Ω | R1 | 1
-1MΩ | R2, R15, R16, R18 | 4
-10kΩ | R3, R4, R5, R6, R7, R21, R26, R27, R28, R29 | 10
-7.5kΩ | R12 | 1
-100kΩ | R13, R14 | 2
-15Ω | R17 | 1
-120kΩ | R19 | 1
-510Ω | R22 | 1
-1.5kΩ | R23 | 1
-680Ω | R24, R25 | 2
-10k wire thermistor | TH1 | 1
-JST Female connector (2mm pitch) | to_battery1 | 1
-Adafruit 6050 | to_usb_c1 | 1
-74LVC1G04 | U1 | 1
-TPS923610DRLR | U2 | 1
-TLV75533PDBV | U3 | 1
-ESP32-S3-WROOM-1 | U4 | 1
-GDEY0426T82-FL01C |   | 1
-Battery |   | 1
+BQ25616RTWR | 1 | https://www.mouser.com/en/ProductDetail/Texas-Instruments/BQ25616RTWR?qs=GBLSl2AkirsDraYGbx2aRw%3D%3D | https://www.digikey.com/en/products/detail/texas-instruments/BQ25616RTWR/11615973 | $3.19
+-- | -- | -- | -- | --
+Adafruit 3983 (10-pack) | 1 | https://www.mouser.com/c/?q=Adafruit%203983 | https://www.digikey.com/en/products/detail/adafruit-industries-llc/3983/9826291 | $1.95
+1uF 1206 Capacitor | 5 | https://www.mouser.com/en/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/multilayer-ceramic-capacitors-mlcc-smd-smt/?capacitance=1%20uF&case%20code%20-%20in=1206 | https://www.digikey.com/en/products/filter/ceramic-capacitors/60?s=N4IgTCBcDaICwAYDsBmADABiQdgDQFUAjOABwE8cB7EAXQF8g | $0.10
+4.7uF 1206 Capacitor | 9 | https://www.mouser.com/en/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/multilayer-ceramic-capacitors-mlcc-smd-smt/?capacitance=4.7%20uF&case%20code%20-%20in=1206 | https://www.digikey.com/en/products/filter/ceramic-capacitors/60?s=N4IgTCBcDaICwAYDsBmADABiQdgDQFUAjOABwE8cB7EAXQF8g | $0.12
+10uF 1206 Capacitor | 5 | https://www.mouser.com/en/c/passive-components/capacitors/?case%20code%20-%20in=1206&capacitance=10%20uF | https://www.digikey.com/en/products/filter/ceramic-capacitors/60?s=N4IgTCBcDaICwAYDsBmADABiQdgDQFUAjOABwE8cB7EAXQF8g | $0.15
+0.1uF 1206 Capacitor | 2 | https://www.mouser.com/en/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/multilayer-ceramic-capacitors-mlcc-smd-smt/?capacitance=0.1%20uF&case%20code%20-%20in=1206 | https://www.digikey.com/en/products/filter/ceramic-capacitors/60?s=N4IgTCBcDaICwAYDsBmADABiQdgDQFUAjOABwE8cB7EAXQF8g | $0.10
+4.7uF/50V 1206 Capacitor | 1 | https://www.mouser.com/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/multilayer-ceramic-capacitors-mlcc-smd-smt/?capacitance=4.7%20uF&case%20code%20-%20in=1206&voltage%20rating%20dc=50%20VDC | https://www.digikey.com/en/products/filter/ceramic-capacitors/60?s=N4IgTCBcDaICwAYDsBmADABiQdgDQFUAjOABwE8cB7EAXQF8g | $0.25
+47nF 1206 Capacitor | 1 | https://www.mouser.com/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/multilayer-ceramic-capacitors-mlcc-smd-smt/?capacitance=47%20nF&case%20code%20-%20in=1206 | https://www.digikey.com/en/products/filter/ceramic-capacitors/60?s=N4IgTCBcDaICwAYDsBmADABiQdgDQFUAjOABwE8cB7EAXQF8g | $0.10
+MBR0530 | 3 | https://www.mouser.com/ProductDetail/onsemi/MBR0530?qs=VOMQJJE%252BBNniwJKcE3T43Q%3D%3D | https://www.digikey.com/en/products/detail/smc-diode-solutions/MBR0530/16692306 | $0.25
+SMF5.0A | 1 | https://www.mouser.com/c/?q=SMF5.0A | https://www.digikey.com/en/products/detail/smc-diode-solutions/SMF5-0A/21705383 | $0.30
+LED 1206 | 2 | https://www.mouser.com/c/optoelectronics/led-lighting/leds-light-emitting-diodes/?mounting%20style=SMD%2FSMT&package%20%2F%20case=1206%20%283216%20metric%29 | https://www.digikey.com/en/products/filter/led-indication-discrete/105 | $0.20
+112L-TDA0 | 1 | https://www.mouser.com/c/?q=112L-TDA0 | https://www.digikey.com/en/products/detail/attend-technology/112L-TDA0/26236322 | $3.51
+47uH Inductor (5.0x5.0x4.0mm) | 1 | https://www.mouser.com/en/c/passive-components/inductors-chokes-coils/?inductance=47%20uH | https://www.digikey.com/en/products/filter/fixed-inductors/71 | $0.65
+1uH Inductor (1206) | 1 | https://www.mouser.com/c/passive-components/inductors-chokes-coils/?case%20code%20-%20in=1206&inductance=1%20uH | https://www.digikey.com/en/products/filter/fixed-inductors/71 | $0.25
+10uH Inductor (1206) | 1 | https://www.mouser.com/c/passive-components/inductors-chokes-coils/?case%20code%20-%20in=1206&inductance=10%20uH | https://www.digikey.com/en/products/filter/fixed-inductors/71 | $0.30
+Si1308EDL | 1 | https://www.mouser.com/c/?q=Si1308EDL | https://www.digikey.com/en/products/detail/evvo/SI1308EDL-EV/26221122 | $0.45
+BSS138 | 2 | https://www.mouser.com/en/ProductDetail/onsemi/BSS138?qs=HK%252BeIG1iaahCeqBvjB4arg%3D%3D | https://www.digikey.com/en/products/detail/onsemi/BSS138/244210 | $0.18
+0.47Ω 1206 Resistor | 1 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=470%20mOhms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.12
+1MΩ 1206 Resistor | 4 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=1%20MOhms | https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF1206FG1M00/1758780 | $0.10
+10kΩ 1206 Resistor | 10 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=10%20kOhms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.10
+7.5kΩ 1206 Resistor | 1 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=7.5%20kOhms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.10
+100kΩ 1206 Resistor | 2 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=100%20kOhms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.10
+15Ω 1206 Resistor | 1 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=15%20Ohms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.10
+120kΩ 1206 Resistor | 1 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=120%20kOhms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.10
+510Ω 1206 Resistor | 1 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=510%20Ohms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.10
+1.5kΩ 1206 Resistor | 1 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=1.5%20kOhms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.10
+680Ω 1206 Resistor | 2 | https://www.mouser.com/c/passive-components/resistors/smd-resistors-chip-resistors/?case%20code%20-%20in=1206&resistance=680%20Ohms | https://www.digikey.com/en/products/filter/chip-resistor-surface-mount/52 | $0.10
+10k wire thermistor | 1 | https://www.mouser.com/en/c/circuit-protection/thermistors/ntc-thermistors/?resistance=10%20kOhms&termination%20style=Wire%20Lead | https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE100E3103JT2/2230724 | $0.85
+JST SMD Female connector (2mm pitch) | 1 | https://www.mouser.com/c/?q=B2B-PH-SM4-TB | https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-PH-SM4-TB/926641 | $0.47
+Adafruit 6050 | 1 | https://www.mouser.com/c/?q=Adafruit%206050 | https://www.digikey.com/en/products/result?keywords=Adafruit%206050 | $2.95
+74LVC1G04 | 1 | https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/74LVC1G04W5-7?qs=8Dv1RiiPiVJr3C1LRLmsKw%3D%3D | https://www.digikey.com/en/products/detail/nexperia-usa-inc/74LVC1G04GW-125/763183 | $0.13
+TPS923610DRLR | 1 | https://www.mouser.com/ProductDetail/Texas-Instruments/TPS923610DRLR?qs=6avfeC6zeS4q7%2F134KCjZw%3D%3D | https://www.digikey.com/en/products/detail/texas-instruments/TPS923610DRLR/28245042 | $0.92
+TLV75533PDBV | 1 | https://www.mouser.com/en/ProductDetail/Texas-Instruments/TLV75533PDBVR?qs=55YtniHzbhAKEwqeO2xJXQ%3D%3D | https://www.digikey.com/en/products/detail/texas-instruments/TLV75533PDBVR/9356541 | $0.42
+ESP32-S3-WROOM-1 | 1 | https://www.mouser.com/c/?q=ESP32-S3-WROOM-1 | https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N8/15200089 | $5.66
+GDEY0426T82-FL01C | 1 | Not stocked on Mouser (see Good Display) | Not stocked on DigiKey (see Good Display) | $22.00
+LiPo Battery (1Ah) | 1 | Not stocked on Mouser (see Adafruit/Amazon) | Not stocked on DigiKey (see Adafruit/Amazon) | $9.95
