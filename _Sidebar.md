@@ -9,6 +9,7 @@
 ### [Walkthrough](https://github.com/OSHE-Github/OSHE-Reader/wiki/Walkthrough)
 ## Flashing
 ### [Link to Original CrossPoint Reader Repository](https://github.com/crosspoint-reader/crosspoint-reader)
+### [Firmware Documentation](https://github.com/OSHE-Github/OSHE-Reader/wiki/Firmware-Documentation)
 ### [Tutorial - Flashing Firmware](https://github.com/OSHE-Github/OSHE-Reader/wiki/Tutorial-%E2%80%90-Flashing-Firmware)
 ## Case
 ### [Printing the Case](https://github.com/OSHE-Github/OSHE-Reader/wiki/Printing-the-Case)
