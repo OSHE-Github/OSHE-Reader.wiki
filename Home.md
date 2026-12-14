@@ -7,4 +7,3 @@ Currently, the market for electronic reader devices (e-readers), which support t
 # Reports
 ### [Fall 2025](https://github.com/OSHE-Github/OSHE-Reader/blob/main/Reports/OSHE%20Reader%20Fall%202025%20Semester%20Report.pdf)
 ### [Spring 2026](https://github.com/OSHE-Github/OSHE-Reader/blob/main/Reports/OSHE%20Reader%20Spring%202026%20Semester%20Report.pdf)
-### Fall 2026
