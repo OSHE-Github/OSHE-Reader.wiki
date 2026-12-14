@@ -6,7 +6,6 @@
 ## Building
 ### [Soldering Strategies](https://github.com/OSHE-Github/OSHE-Reader/wiki/Soldering-Strategies)
 ### [Harder Components](https://github.com/OSHE-Github/OSHE-Reader/wiki/Harder-Components)
-### [Walkthrough](https://github.com/OSHE-Github/OSHE-Reader/wiki/Walkthrough)
 ## Flashing
 ### [Firmware Documentation](https://github.com/OSHE-Github/OSHE-Reader/wiki/Firmware-Documentation)
 ### [Tutorial - Flashing Firmware](https://github.com/OSHE-Github/OSHE-Reader/wiki/Tutorial-%E2%80%90-Flashing-Firmware)
