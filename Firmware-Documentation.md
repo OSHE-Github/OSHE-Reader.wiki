@@ -36,11 +36,6 @@
     - Configured double-clicking the power button to toggle the frontlight by default.
     - Warm/cool color selection through GPIO 16 is not currently implemented.
 
-- **Battery Monitoring**
-    - Disabled the on-screen battery indicator.
-    - Removed the misleading 0% battery reading.
-    - Battery voltage and charging status are not connected to the processor for monitoring.
-
 - **Firmware Compilation and Uploading**
     - Added a dedicated `[env:oshe]` PlatformIO environment.
     - Added the `flash_oshe.bat` script to simplify building and uploading firmware.
