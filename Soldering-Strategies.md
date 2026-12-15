@@ -7,5 +7,7 @@ If you are soldering those components by hand it is recommended that these are t
 The main goal was to make each piece hand-solderable. We used a **1206 package** for most passives when possible. All abnormal footprints that could be considered more difficult will be listed in the [Harder Components](https://github.com/OSHE-Github/OSHE-Reader/wiki/Harder-Components) page.
 
 Some helpful tutorial videos:
+
 [Soldering 1206 SMD resistor by Tomislav Darlic](https://www.youtube.com/watch?v=_DsCdOaRUPM)
+
 [Soldering Crash Course: Basic Techniques, Tips and Advice! by wermy](https://www.youtube.com/watch?v=6rmErwU5E-k)
