@@ -17,7 +17,7 @@
 | Bottom Left | 7 | Back |
 | Top Right | 5 | Up / Previous Page |
 | Bottom Right | 4 | Down / Next Page |
-| Center | 8 | Home / Power |
+| Center | 8 | Hold to power down / Double press to turn on lights to last selected mode |
 
 - **Display Configuration**
     - Configured the SSD1677 display controller.
