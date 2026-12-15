@@ -1,3 +1,4 @@
+## Flashing the Firmware onto the ESP32-S3
 OSHE Reader uses a custom fork of crosspoint reader for its firmware. To install this on the reader follow these steps. 
 1. Unplug the reader from any power source
 2. Use a jumper wire to jump the boot select pin on the board
