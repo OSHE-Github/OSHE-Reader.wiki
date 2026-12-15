@@ -10,4 +10,4 @@
 ### [Firmware Documentation](https://github.com/OSHE-Github/OSHE-Reader/wiki/Firmware-Documentation)
 ### [Tutorial - Flashing Firmware](https://github.com/OSHE-Github/OSHE-Reader/wiki/Tutorial-%E2%80%90-Flashing-Firmware)
 ## Case
-### [Printing the Case](https://github.com/OSHE-Github/OSHE-Reader/wiki/Case-and-Assembly)
+### [Case and Assembly](https://github.com/OSHE-Github/OSHE-Reader/wiki/Case-and-Assembly)
